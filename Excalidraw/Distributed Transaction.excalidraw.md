@@ -23,257 +23,39 @@ Setting up Orchestration for handling it
 1. Temporal
 2. AWS Step function ^UIr4s8wQ
 
+%%
 ## Drawing
-```json
-{
-	"type": "excalidraw",
-	"version": 2,
-	"source": "https://github.com/zsviczian/obsidian-excalidraw-plugin/releases/tag/2.20.5",
-	"elements": [
-		{
-			"id": "TuJqXkG9",
-			"type": "text",
-			"x": -444.921875,
-			"y": -330.0625,
-			"width": 154,
-			"height": 25,
-			"angle": 0,
-			"strokeColor": "#1e1e1e",
-			"backgroundColor": "transparent",
-			"fillStyle": "solid",
-			"strokeWidth": 2,
-			"strokeStyle": "solid",
-			"roughness": 1,
-			"opacity": 100,
-			"groupIds": [],
-			"frameId": null,
-			"index": "a0",
-			"roundness": null,
-			"seed": 1679338565,
-			"version": 28,
-			"versionNonce": 609101573,
-			"isDeleted": false,
-			"boundElements": [],
-			"updated": 1778426779361,
-			"locked": false,
-			"text": "2 Phase commit",
-			"rawText": "2 Phase commit",
-			"fontSize": 20,
-			"fontFamily": 8,
-			"textAlign": "left",
-			"verticalAlign": "top",
-			"containerId": null,
-			"originalText": "2 Phase commit",
-			"autoResize": true,
-			"lineHeight": 1.25,
-			"hasTextLink": false,
-			"link": null
-		},
-		{
-			"id": "tghixzzt",
-			"type": "text",
-			"x": -165.63671875,
-			"y": -338.8515625,
-			"width": 132,
-			"height": 25,
-			"angle": 0,
-			"strokeColor": "#1e1e1e",
-			"backgroundColor": "transparent",
-			"fillStyle": "solid",
-			"strokeWidth": 2,
-			"strokeStyle": "solid",
-			"roughness": 1,
-			"opacity": 100,
-			"groupIds": [],
-			"frameId": null,
-			"index": "a1",
-			"roundness": null,
-			"seed": 205818923,
-			"version": 65,
-			"versionNonce": 475856485,
-			"isDeleted": false,
-			"boundElements": [],
-			"updated": 1778426779361,
-			"locked": false,
-			"text": "Saga Pattern",
-			"rawText": "Saga Pattern",
-			"fontSize": 20,
-			"fontFamily": 8,
-			"textAlign": "left",
-			"verticalAlign": "top",
-			"containerId": null,
-			"originalText": "Saga Pattern",
-			"autoResize": true,
-			"lineHeight": 1.25,
-			"hasTextLink": false,
-			"link": null
-		},
-		{
-			"id": "kFkbkZoh",
-			"type": "text",
-			"x": -258.48046875,
-			"y": -410.96484375,
-			"width": 354.1998596191406,
-			"height": 35,
-			"angle": 0,
-			"strokeColor": "#1e1e1e",
-			"backgroundColor": "transparent",
-			"fillStyle": "solid",
-			"strokeWidth": 2,
-			"strokeStyle": "solid",
-			"roughness": 1,
-			"opacity": 100,
-			"groupIds": [],
-			"frameId": null,
-			"index": "a2",
-			"roundness": null,
-			"seed": 1248367845,
-			"version": 84,
-			"versionNonce": 887557605,
-			"isDeleted": false,
-			"boundElements": [],
-			"updated": 1778426737495,
-			"locked": false,
-			"text": "DISTRIBUTED TRANSACTION",
-			"rawText": "DISTRIBUTED TRANSACTION",
-			"fontSize": 28,
-			"fontFamily": 8,
-			"textAlign": "left",
-			"verticalAlign": "top",
-			"containerId": null,
-			"originalText": "DISTRIBUTED TRANSACTION",
-			"autoResize": true,
-			"lineHeight": 1.25,
-			"hasTextLink": false,
-			"link": null
-		},
-		{
-			"id": "h1D5FUh5",
-			"type": "text",
-			"x": -167.97265625,
-			"y": -299.3828125,
-			"width": 202.39971923828125,
-			"height": 40,
-			"angle": 0,
-			"strokeColor": "#1e1e1e",
-			"backgroundColor": "transparent",
-			"fillStyle": "solid",
-			"strokeWidth": 2,
-			"strokeStyle": "solid",
-			"roughness": 1,
-			"opacity": 100,
-			"groupIds": [],
-			"frameId": null,
-			"index": "a3",
-			"roundness": null,
-			"seed": 509765925,
-			"version": 75,
-			"versionNonce": 1650933765,
-			"isDeleted": false,
-			"boundElements": [],
-			"updated": 1778426845788,
-			"locked": false,
-			"text": "1. Eventual Consistency\n2. Choreography",
-			"rawText": "1. Eventual Consistency\n2. Choreography",
-			"fontSize": 16,
-			"fontFamily": 8,
-			"textAlign": "left",
-			"verticalAlign": "top",
-			"containerId": null,
-			"originalText": "1. Eventual Consistency\n2. Choreography",
-			"autoResize": true,
-			"lineHeight": 1.25,
-			"hasTextLink": false
-		},
-		{
-			"id": "UIr4s8wQ",
-			"type": "text",
-			"x": -162.04296875,
-			"y": -236.1171875,
-			"width": 351.99951171875,
-			"height": 80,
-			"angle": 0,
-			"strokeColor": "#1e1e1e",
-			"backgroundColor": "transparent",
-			"fillStyle": "solid",
-			"strokeWidth": 2,
-			"strokeStyle": "solid",
-			"roughness": 1,
-			"opacity": 100,
-			"groupIds": [],
-			"frameId": null,
-			"index": "a4",
-			"roundness": null,
-			"seed": 717275845,
-			"version": 127,
-			"versionNonce": 1860664363,
-			"isDeleted": false,
-			"boundElements": null,
-			"updated": 1778426885038,
-			"locked": false,
-			"text": "Setting up Orchestration for handling it\n\n1. Temporal\n2. AWS Step function",
-			"rawText": "Setting up Orchestration for handling it\n\n1. Temporal\n2. AWS Step function",
-			"fontSize": 16,
-			"fontFamily": 8,
-			"textAlign": "left",
-			"verticalAlign": "top",
-			"containerId": null,
-			"originalText": "Setting up Orchestration for handling it\n\n1. Temporal\n2. AWS Step function",
-			"autoResize": true,
-			"lineHeight": 1.25,
-			"hasTextLink": false
-		}
-	],
-	"appState": {
-		"theme": "dark",
-		"viewBackgroundColor": "#ffffff",
-		"currentItemStrokeColor": "#1e1e1e",
-		"currentItemBackgroundColor": "transparent",
-		"currentItemFillStyle": "solid",
-		"currentItemStrokeWidth": 2,
-		"currentItemStrokeStyle": "solid",
-		"currentItemRoughness": 1,
-		"currentItemOpacity": 100,
-		"currentItemFontFamily": 8,
-		"currentItemFontSize": 16,
-		"currentItemTextAlign": "left",
-		"currentItemStartArrowhead": null,
-		"currentItemEndArrowhead": "arrow",
-		"currentItemArrowType": "round",
-		"currentItemFrameRole": null,
-		"scrollX": 679.75,
-		"scrollY": 497.2265625,
-		"zoom": {
-			"value": 1
-		},
-		"currentItemRoundness": "round",
-		"gridSize": 20,
-		"gridStep": 5,
-		"gridModeEnabled": false,
-		"gridColor": {
-			"Bold": "rgba(217, 217, 217, 0.5)",
-			"Regular": "rgba(230, 230, 230, 0.5)"
-		},
-		"currentStrokeOptions": null,
-		"frameRendering": {
-			"enabled": true,
-			"clip": true,
-			"name": true,
-			"outline": true,
-			"markerName": true,
-			"markerEnabled": true
-		},
-		"objectsSnapModeEnabled": false,
-		"activeTool": {
-			"type": "selection",
-			"customType": null,
-			"locked": false,
-			"fromSelection": false,
-			"lastActiveTool": null
-		},
-		"disableContextMenu": false
-	},
-	"files": {}
-}
+```compressed-json
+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
+
+RZH1lwOAMOizFSOEEDl9hpEAA===
 ```
 %%
